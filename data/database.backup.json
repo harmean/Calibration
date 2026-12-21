@@ -1,13 +1,13 @@
 {
   "meta": {
-    "version": 2,
-    "updatedAt": "2026-12-21T18:39:45.430Z",
+    "version": 3,
+    "updatedAt": "2026-12-21T18:50:30.664Z",
     "source": "Gage_Calibration_Due_Dates-1-1.xlsx"
   },
   "profiles": [
     {
-      "id": "prof_mxxmdb0l_iejl3",
-      "name": "Andrew Harmer",
+      "id": "prof_default",
+      "name": "Default User",
       "avatar": ""
     }
   ],
@@ -30,7 +30,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-06-03"
+      "dueDate": "2026-06-03",
+      "group": "Durometers"
     },
     {
       "id": "eq_import_002",
@@ -50,7 +51,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-06-10"
+      "dueDate": "2026-06-10",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_003",
@@ -70,7 +72,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-06-14"
+      "dueDate": "2026-06-14",
+      "group": "Other"
     },
     {
       "id": "eq_import_004",
@@ -90,7 +93,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-06-20"
+      "dueDate": "2026-06-20",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_005",
@@ -110,7 +114,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-06-20"
+      "dueDate": "2026-06-20",
+      "group": "Other"
     },
     {
       "id": "eq_import_006",
@@ -130,7 +135,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-06-20"
+      "dueDate": "2026-06-20",
+      "group": "Other"
     },
     {
       "id": "eq_import_007",
@@ -150,7 +156,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-06-22"
+      "dueDate": "2026-06-22",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_008",
@@ -170,7 +177,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-01"
+      "dueDate": "2026-07-01",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_009",
@@ -190,7 +198,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-01"
+      "dueDate": "2026-07-01",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_010",
@@ -210,7 +219,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-05"
+      "dueDate": "2026-07-05",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_011",
@@ -230,7 +240,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-05"
+      "dueDate": "2026-07-05",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_012",
@@ -250,7 +261,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-05"
+      "dueDate": "2026-07-05",
+      "group": "Other"
     },
     {
       "id": "eq_import_013",
@@ -270,7 +282,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-05"
+      "dueDate": "2026-07-05",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_014",
@@ -290,7 +303,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-05"
+      "dueDate": "2026-07-05",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_015",
@@ -310,7 +324,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-05"
+      "dueDate": "2026-07-05",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_016",
@@ -330,7 +345,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-05"
+      "dueDate": "2026-07-05",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_017",
@@ -350,7 +366,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-05"
+      "dueDate": "2026-07-05",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_018",
@@ -370,7 +387,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-05"
+      "dueDate": "2026-07-05",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_019",
@@ -390,7 +408,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-11"
+      "dueDate": "2026-07-11",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_020",
@@ -410,7 +429,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-19"
+      "dueDate": "2026-07-19",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_021",
@@ -430,7 +450,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-22"
+      "dueDate": "2026-07-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_022",
@@ -450,7 +471,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-22"
+      "dueDate": "2026-07-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_023",
@@ -470,7 +492,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-22"
+      "dueDate": "2026-07-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_024",
@@ -490,7 +513,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-22"
+      "dueDate": "2026-07-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_025",
@@ -510,7 +534,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-22"
+      "dueDate": "2026-07-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_026",
@@ -530,7 +555,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-22"
+      "dueDate": "2026-07-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_027",
@@ -550,7 +576,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-23"
+      "dueDate": "2026-07-23",
+      "group": "Other"
     },
     {
       "id": "eq_import_028",
@@ -570,7 +597,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-23"
+      "dueDate": "2026-07-23",
+      "group": "Force / Load Testers"
     },
     {
       "id": "eq_import_029",
@@ -590,7 +618,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-23"
+      "dueDate": "2026-07-23",
+      "group": "Force / Load Testers"
     },
     {
       "id": "eq_import_030",
@@ -610,7 +639,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-23"
+      "dueDate": "2026-07-23",
+      "group": "Force / Load Testers"
     },
     {
       "id": "eq_import_031",
@@ -630,7 +660,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-07-24"
+      "dueDate": "2026-07-24",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_032",
@@ -650,7 +681,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-08-02"
+      "dueDate": "2026-08-02",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_033",
@@ -670,7 +702,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-08-03"
+      "dueDate": "2026-08-03",
+      "group": "Other"
     },
     {
       "id": "eq_import_034",
@@ -690,7 +723,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-08-05"
+      "dueDate": "2026-08-05",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_035",
@@ -710,7 +744,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-08-07"
+      "dueDate": "2026-08-07",
+      "group": "Other"
     },
     {
       "id": "eq_import_036",
@@ -730,7 +765,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-08-08"
+      "dueDate": "2026-08-08",
+      "group": "Durometers"
     },
     {
       "id": "eq_import_037",
@@ -750,7 +786,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-08-08"
+      "dueDate": "2026-08-08",
+      "group": "Other"
     },
     {
       "id": "eq_import_038",
@@ -770,7 +807,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-08-10"
+      "dueDate": "2026-08-10",
+      "group": "Other"
     },
     {
       "id": "eq_import_039",
@@ -790,7 +828,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-08-13"
+      "dueDate": "2026-08-13",
+      "group": "Other"
     },
     {
       "id": "eq_import_040",
@@ -810,7 +849,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-08-21"
+      "dueDate": "2026-08-21",
+      "group": "Force / Load Testers"
     },
     {
       "id": "eq_import_041",
@@ -830,7 +870,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-08-21"
+      "dueDate": "2026-08-21",
+      "group": "Micrometers"
     },
     {
       "id": "eq_import_042",
@@ -850,7 +891,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-09-04"
+      "dueDate": "2026-09-04",
+      "group": "Balances / Scales"
     },
     {
       "id": "eq_import_043",
@@ -870,7 +912,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-09-08"
+      "dueDate": "2026-09-08",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_044",
@@ -890,7 +933,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-09-12"
+      "dueDate": "2026-09-12",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_045",
@@ -910,7 +954,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-09-12"
+      "dueDate": "2026-09-12",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_046",
@@ -930,7 +975,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-09-26"
+      "dueDate": "2026-09-26",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_047",
@@ -950,7 +996,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-09-26"
+      "dueDate": "2026-09-26",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_048",
@@ -970,7 +1017,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-09-26"
+      "dueDate": "2026-09-26",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_049",
@@ -990,7 +1038,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-09-26"
+      "dueDate": "2026-09-26",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_050",
@@ -1010,7 +1059,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-09-26"
+      "dueDate": "2026-09-26",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_051",
@@ -1030,7 +1080,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-09-28"
+      "dueDate": "2026-09-28",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_052",
@@ -1050,7 +1101,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_053",
@@ -1070,7 +1122,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_054",
@@ -1090,7 +1143,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_055",
@@ -1110,7 +1164,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_056",
@@ -1130,7 +1185,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_057",
@@ -1150,7 +1206,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_058",
@@ -1170,7 +1227,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_059",
@@ -1190,7 +1248,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_060",
@@ -1210,7 +1269,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_061",
@@ -1230,7 +1290,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_062",
@@ -1250,7 +1311,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_063",
@@ -1270,7 +1332,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_064",
@@ -1290,7 +1353,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_065",
@@ -1310,7 +1374,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Other"
     },
     {
       "id": "eq_import_066",
@@ -1330,7 +1395,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Other"
     },
     {
       "id": "eq_import_067",
@@ -1350,7 +1416,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Other"
     },
     {
       "id": "eq_import_068",
@@ -1370,7 +1437,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-03"
+      "dueDate": "2026-10-03",
+      "group": "Other"
     },
     {
       "id": "eq_import_069",
@@ -1390,7 +1458,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-04"
+      "dueDate": "2026-10-04",
+      "group": "Force / Load Testers"
     },
     {
       "id": "eq_import_070",
@@ -1410,7 +1479,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-04"
+      "dueDate": "2026-10-04",
+      "group": "Force / Load Testers"
     },
     {
       "id": "eq_import_071",
@@ -1430,7 +1500,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-04"
+      "dueDate": "2026-10-04",
+      "group": "Force / Load Testers"
     },
     {
       "id": "eq_import_072",
@@ -1450,7 +1521,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-04"
+      "dueDate": "2026-10-04",
+      "group": "Force / Load Testers"
     },
     {
       "id": "eq_import_073",
@@ -1470,7 +1542,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-06"
+      "dueDate": "2026-10-06",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_074",
@@ -1490,7 +1563,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-14"
+      "dueDate": "2026-10-14",
+      "group": "Durometers"
     },
     {
       "id": "eq_import_075",
@@ -1510,7 +1584,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-14"
+      "dueDate": "2026-10-14",
+      "group": "Durometers"
     },
     {
       "id": "eq_import_076",
@@ -1530,7 +1605,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-19"
+      "dueDate": "2026-10-19",
+      "group": "Other"
     },
     {
       "id": "eq_import_077",
@@ -1550,7 +1626,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-20"
+      "dueDate": "2026-10-20",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_078",
@@ -1570,7 +1647,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-20"
+      "dueDate": "2026-10-20",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_079",
@@ -1590,7 +1668,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-20"
+      "dueDate": "2026-10-20",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_080",
@@ -1610,7 +1689,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-10-20"
+      "dueDate": "2026-10-20",
+      "group": "Fixtures & Templates"
     },
     {
       "id": "eq_import_081",
@@ -1630,7 +1710,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-11-02"
+      "dueDate": "2026-11-02",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_082",
@@ -1650,7 +1731,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-11-20"
+      "dueDate": "2026-11-20",
+      "group": "Force / Load Testers"
     },
     {
       "id": "eq_import_083",
@@ -1670,7 +1752,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-04"
+      "dueDate": "2026-12-04",
+      "group": "Balances / Scales"
     },
     {
       "id": "eq_import_084",
@@ -1690,7 +1773,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-08"
+      "dueDate": "2026-12-08",
+      "group": "Other"
     },
     {
       "id": "eq_import_085",
@@ -1710,7 +1794,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-08"
+      "dueDate": "2026-12-08",
+      "group": "Durometers"
     },
     {
       "id": "eq_import_086",
@@ -1730,7 +1815,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-08"
+      "dueDate": "2026-12-08",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_087",
@@ -1750,7 +1836,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-08"
+      "dueDate": "2026-12-08",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_088",
@@ -1770,7 +1857,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-08"
+      "dueDate": "2026-12-08",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_089",
@@ -1790,7 +1878,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-08"
+      "dueDate": "2026-12-08",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_090",
@@ -1810,7 +1899,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-15"
+      "dueDate": "2026-12-15",
+      "group": "Other"
     },
     {
       "id": "eq_import_091",
@@ -1830,7 +1920,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-19"
+      "dueDate": "2026-12-19",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_092",
@@ -1850,7 +1941,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-19"
+      "dueDate": "2026-12-18",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_093",
@@ -1870,7 +1962,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-19"
+      "dueDate": "2026-12-19",
+      "group": "Balances / Scales"
     },
     {
       "id": "eq_import_094",
@@ -1890,7 +1983,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-20"
+      "dueDate": "2026-12-20",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_095",
@@ -1910,7 +2004,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-21"
+      "dueDate": "2026-12-21",
+      "group": "Fixtures & Templates"
     },
     {
       "id": "eq_import_096",
@@ -1930,7 +2025,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-22"
+      "dueDate": "2026-12-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_097",
@@ -1950,7 +2046,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-22"
+      "dueDate": "2026-12-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_098",
@@ -1970,7 +2067,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-22"
+      "dueDate": "2026-12-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_099",
@@ -1990,7 +2088,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-22"
+      "dueDate": "2026-12-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_100",
@@ -2010,7 +2109,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-22"
+      "dueDate": "2026-12-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_101",
@@ -2030,7 +2130,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-22"
+      "dueDate": "2026-12-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_102",
@@ -2050,7 +2151,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-22"
+      "dueDate": "2026-12-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_103",
@@ -2070,7 +2172,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-22"
+      "dueDate": "2026-12-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_104",
@@ -2090,7 +2193,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-22"
+      "dueDate": "2026-12-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_105",
@@ -2110,7 +2214,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-22"
+      "dueDate": "2026-12-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_106",
@@ -2130,7 +2235,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-22"
+      "dueDate": "2026-12-22",
+      "group": "Other"
     },
     {
       "id": "eq_import_107",
@@ -2150,7 +2256,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-24"
+      "dueDate": "2026-12-24",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_108",
@@ -2170,7 +2277,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-24"
+      "dueDate": "2026-12-24",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_109",
@@ -2190,7 +2298,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-24"
+      "dueDate": "2026-12-24",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_110",
@@ -2210,7 +2319,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-24"
+      "dueDate": "2026-12-24",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_111",
@@ -2230,7 +2340,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-24"
+      "dueDate": "2026-12-24",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_112",
@@ -2250,7 +2361,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2026-12-30"
+      "dueDate": "2026-12-30",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_113",
@@ -2270,7 +2382,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-01-13"
+      "dueDate": "2027-01-13",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_114",
@@ -2290,7 +2403,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-01-13"
+      "dueDate": "2027-01-13",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_115",
@@ -2310,7 +2424,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-01-13"
+      "dueDate": "2027-01-13",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_116",
@@ -2330,7 +2445,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-01-13"
+      "dueDate": "2027-01-13",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_117",
@@ -2350,7 +2466,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-01-13"
+      "dueDate": "2027-01-13",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_118",
@@ -2370,7 +2487,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-01-30"
+      "dueDate": "2027-01-30",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_119",
@@ -2390,7 +2508,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-01-30"
+      "dueDate": "2027-01-30",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_120",
@@ -2410,7 +2529,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-01-30"
+      "dueDate": "2027-01-30",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_121",
@@ -2430,7 +2550,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-01-30"
+      "dueDate": "2027-01-30",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_122",
@@ -2450,7 +2571,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-01-30"
+      "dueDate": "2027-01-30",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_123",
@@ -2470,7 +2592,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-02-12"
+      "dueDate": "2027-02-12",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_124",
@@ -2490,7 +2613,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-02-12"
+      "dueDate": "2027-02-12",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_125",
@@ -2510,7 +2634,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-02-12"
+      "dueDate": "2027-02-12",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_126",
@@ -2530,7 +2655,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-02-12"
+      "dueDate": "2027-02-12",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_127",
@@ -2550,7 +2676,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-02-12"
+      "dueDate": "2027-02-12",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_128",
@@ -2570,7 +2697,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-02-23"
+      "dueDate": "2027-02-23",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_129",
@@ -2590,7 +2718,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-03-03"
+      "dueDate": "2027-03-03",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_130",
@@ -2610,7 +2739,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-03-14"
+      "dueDate": "2027-03-14",
+      "group": "Test Weights"
     },
     {
       "id": "eq_import_131",
@@ -2630,7 +2760,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-04-02"
+      "dueDate": "2027-04-02",
+      "group": "Other"
     },
     {
       "id": "eq_import_132",
@@ -2650,7 +2781,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-04-06"
+      "dueDate": "2027-04-06",
+      "group": "Durometers"
     },
     {
       "id": "eq_import_133",
@@ -2670,7 +2802,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-04-13"
+      "dueDate": "2027-04-13",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_134",
@@ -2690,7 +2823,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-04-13"
+      "dueDate": "2027-04-13",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_135",
@@ -2710,7 +2844,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-04-16"
+      "dueDate": "2027-04-16",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_136",
@@ -2730,7 +2865,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-04-18"
+      "dueDate": "2027-04-18",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_137",
@@ -2750,7 +2886,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-04-19"
+      "dueDate": "2027-04-19",
+      "group": "Balances / Scales"
     },
     {
       "id": "eq_import_138",
@@ -2770,7 +2907,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-04-23"
+      "dueDate": "2027-04-23",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_139",
@@ -2790,7 +2928,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-04-24"
+      "dueDate": "2027-04-24",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_140",
@@ -2810,7 +2949,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-04-24"
+      "dueDate": "2027-04-24",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_141",
@@ -2830,7 +2970,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-05-10"
+      "dueDate": "2027-05-10",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_142",
@@ -2850,7 +2991,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-05-22"
+      "dueDate": "2027-05-22",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_143",
@@ -2870,7 +3012,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-05-25"
+      "dueDate": "2027-05-25",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_144",
@@ -2890,7 +3033,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-06-17"
+      "dueDate": "2027-06-17",
+      "group": "Other"
     },
     {
       "id": "eq_import_145",
@@ -2910,7 +3054,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-07-24"
+      "dueDate": "2027-07-24",
+      "group": "Other"
     },
     {
       "id": "eq_import_146",
@@ -2930,7 +3075,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-07-24"
+      "dueDate": "2027-07-24",
+      "group": "Other"
     },
     {
       "id": "eq_import_147",
@@ -2950,7 +3096,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-07-24"
+      "dueDate": "2027-07-24",
+      "group": "Other"
     },
     {
       "id": "eq_import_148",
@@ -2970,7 +3117,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-07-24"
+      "dueDate": "2027-07-24",
+      "group": "Other"
     },
     {
       "id": "eq_import_149",
@@ -2990,7 +3138,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-07-24"
+      "dueDate": "2027-07-24",
+      "group": "Other"
     },
     {
       "id": "eq_import_150",
@@ -3010,7 +3159,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-08-16"
+      "dueDate": "2027-08-16",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_151",
@@ -3030,7 +3180,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-08-16"
+      "dueDate": "2027-08-16",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_152",
@@ -3050,7 +3201,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-08-21"
+      "dueDate": "2027-08-21",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_153",
@@ -3070,7 +3222,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-08-21"
+      "dueDate": "2027-08-21",
+      "group": "Other"
     },
     {
       "id": "eq_import_154",
@@ -3090,7 +3243,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-08-21"
+      "dueDate": "2027-08-21",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_155",
@@ -3110,7 +3264,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-08-21"
+      "dueDate": "2027-08-21",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_156",
@@ -3130,7 +3285,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-11-02"
+      "dueDate": "2027-11-02",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_157",
@@ -3150,7 +3306,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-11-18"
+      "dueDate": "2027-11-18",
+      "group": "Calipers"
     },
     {
       "id": "eq_import_158",
@@ -3170,7 +3327,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2027-12-14"
+      "dueDate": "2027-12-14",
+      "group": "Other"
     },
     {
       "id": "eq_import_159",
@@ -3190,7 +3348,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2028-05-28"
+      "dueDate": "2028-05-28",
+      "group": "Other"
     },
     {
       "id": "eq_import_160",
@@ -3210,7 +3369,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2028-05-28"
+      "dueDate": "2028-05-28",
+      "group": "Other"
     },
     {
       "id": "eq_import_161",
@@ -3230,7 +3390,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2028-05-28"
+      "dueDate": "2028-05-28",
+      "group": "Other"
     },
     {
       "id": "eq_import_162",
@@ -3250,7 +3411,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-20"
+      "dueDate": "2030-01-20",
+      "group": "Temperature Sensors / Gauges"
     },
     {
       "id": "eq_import_163",
@@ -3270,7 +3432,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-22"
+      "dueDate": "2030-01-22",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_164",
@@ -3290,7 +3453,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-22"
+      "dueDate": "2030-01-22",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_165",
@@ -3310,7 +3474,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-22"
+      "dueDate": "2030-01-22",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_166",
@@ -3330,7 +3495,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-22"
+      "dueDate": "2030-01-22",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_167",
@@ -3350,7 +3516,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-22"
+      "dueDate": "2030-01-22",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_168",
@@ -3370,7 +3537,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-22"
+      "dueDate": "2030-01-22",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_169",
@@ -3390,7 +3558,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-22"
+      "dueDate": "2030-01-22",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_170",
@@ -3410,7 +3579,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-22"
+      "dueDate": "2030-01-22",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_171",
@@ -3430,7 +3600,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-22"
+      "dueDate": "2030-01-22",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_172",
@@ -3450,7 +3621,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-22"
+      "dueDate": "2030-01-22",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_173",
@@ -3470,7 +3642,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-26"
+      "dueDate": "2030-01-26",
+      "group": "Force / Load Testers"
     },
     {
       "id": "eq_import_174",
@@ -3490,7 +3663,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-26"
+      "dueDate": "2030-01-26",
+      "group": "Force / Load Testers"
     },
     {
       "id": "eq_import_175",
@@ -3510,7 +3684,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-29"
+      "dueDate": "2030-01-29",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_176",
@@ -3530,7 +3705,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-29"
+      "dueDate": "2030-01-29",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_177",
@@ -3550,7 +3726,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-29"
+      "dueDate": "2030-01-29",
+      "group": "Gauge Blocks & Standards"
     },
     {
       "id": "eq_import_178",
@@ -3570,7 +3747,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-30"
+      "dueDate": "2030-01-30",
+      "group": "Test Weights"
     },
     {
       "id": "eq_import_179",
@@ -3590,7 +3768,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-01-30"
+      "dueDate": "2030-01-30",
+      "group": "Test Weights"
     },
     {
       "id": "eq_import_180",
@@ -3610,7 +3789,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-03-11"
+      "dueDate": "2030-03-11",
+      "group": "Test Weights"
     },
     {
       "id": "eq_import_181",
@@ -3630,7 +3810,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-03-11"
+      "dueDate": "2030-03-11",
+      "group": "Other"
     },
     {
       "id": "eq_import_182",
@@ -3650,7 +3831,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-03-12"
+      "dueDate": "2030-03-12",
+      "group": "Test Weights"
     },
     {
       "id": "eq_import_183",
@@ -3670,7 +3852,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-06-16"
+      "dueDate": "2030-06-16",
+      "group": "Other"
     },
     {
       "id": "eq_import_184",
@@ -3690,7 +3873,8 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2030-10-06"
+      "dueDate": "2030-10-06",
+      "group": "Measuring Tapes"
     },
     {
       "id": "eq_import_185",
@@ -3710,8 +3894,20 @@
       "serviceContact": "",
       "serviceAddress": "",
       "calibrationProcedure": "",
-      "dueDate": "2031-06-25"
+      "dueDate": "2031-06-25",
+      "group": "Gauge Blocks & Standards"
     }
   ],
-  "calibrations": []
+  "calibrations": [
+    {
+      "id": "cal_mxxmr6h4_kq377",
+      "gaugeId": "ODG266.009",
+      "calibrationDate": "2026-12-21",
+      "nextDueDate": "2026-12-18",
+      "calibrator": "Default User",
+      "result": "Pass",
+      "calibrationType": "Internal",
+      "note": ""
+    }
+  ]
 }
