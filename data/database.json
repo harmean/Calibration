@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 3,
-    "updatedAt": "2026-12-21T19:16:28.045Z",
+    "updatedAt": "2026-12-21T21:15:05.795Z",
     "source": "Gage_Calibration_Due_Dates-1-1.xlsx"
   },
   "profiles": [
@@ -3913,6 +3913,35 @@
       "result": "Pass",
       "calibrationType": "Internal",
       "note": ""
+    }
+  ],
+  "typicalEntries": [
+    {
+      "id": "typ_mxxrx48t_n5uag",
+      "name": "Calipers-Mitutoyo",
+      "group": "Calipers",
+      "subgroup": "Mitutoyo",
+      "data": {
+        "eqStatus": "Active",
+        "eqDescription": "",
+        "eqGroup": "Calipers",
+        "eqHoldReason": "",
+        "eqFreqYears": "1",
+        "eqFreqWeeks": "",
+        "eqFreqHours": "",
+        "eqSerial": "",
+        "eqModel": "",
+        "eqMeasUnit": "mm",
+        "eqTolerance": "0.02mm",
+        "eqLocation": "",
+        "eqOwner": "",
+        "eqPurchDate": "2026-12-21",
+        "eqDueDate": "",
+        "eqManufacturer": "Mitutoyo",
+        "eqServiceContact": "Mitutoyo",
+        "eqServiceAddress": "",
+        "eqProcedure": "                                                                  minimum                nominal                   maximum 1mm gauge block\t           0.1                              1                                  1.1 10mm gauge block                                     9.9                            10                               10.1 25mm gauge block                                    24.9                           25                                25.1 40mm gauge block                                     39.9                           40                                40.1\t\t\t\t\t\t\t\t\t CALIBRATION PROCEDURE FOR DIGITAL CALIPERS    1. Remove old calibration sticker   2. D-bur measuring surfaces   3. Brush away dirt and loose debris   4. Clean sliding surfaces with oil-dampened rag   5. Wipe dry   6. Gather  Gauge Block Masters.   7. Wipe Gauge Block Masters with oil-dampened rag and wipe dry   8. For oustside jaws measure Gauge Block Masters :      2.5mm, 10mm , 25mm and record values.   9. For inside jaws measure Gauge Block Masters :       70mm and record values. 10. For step 9 use gauge blocks       as the measuring surfaces and place one at each end of the wrung        Gauge Block Master. 11 If results meet criteria for acceptance apply a new calibration sticker with       appriopriate identification , calibration date , due date for next calibration         and name of person calibrating it . 12. If results exceeds  +/- 0.13 mm and gauge cannot be       adjusted remove from service 13. Record calibration results and environmental conditions in Calibration Entry."
+      }
     }
   ]
 }
