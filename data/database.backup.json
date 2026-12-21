@@ -1,12 +1,17 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-12-21T18:29:44.910Z"
+    "updatedAt": "2026-12-21T18:33:04.078Z"
   },
   "profiles": [
     {
       "id": "prof_mxxm0h8v_odrm6",
       "name": "Default User",
+      "avatar": ""
+    },
+    {
+      "id": "prof_mxxm4qx8_q32fm",
+      "name": "Andrew Harmer",
       "avatar": ""
     }
   ],
