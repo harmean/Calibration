@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 3,
-    "updatedAt": "2026-12-21T19:07:59.368Z",
+    "updatedAt": "2026-12-21T19:10:07.720Z",
     "source": "Gage_Calibration_Due_Dates-1-1.xlsx"
   },
   "profiles": [
@@ -15,23 +15,23 @@
     {
       "id": "eq_import_001",
       "gaugeId": "ODU705.014",
+      "status": "Active",
       "description": "Durometer. HPSA",
-      "location": "Production",
-      "status": "Legacy",
+      "group": "Durometers",
       "holdReason": "",
       "calibFreq": "",
       "serial": "",
       "model": "",
       "measUnit": "",
       "tolerance": "",
+      "location": "Production",
       "owner": "",
       "purchServiceDate": "",
+      "dueDate": "2026-06-03",
       "manufacturer": "",
       "serviceContact": "",
       "serviceAddress": "",
-      "calibrationProcedure": "",
-      "dueDate": "2026-06-03",
-      "group": "Durometers"
+      "calibrationProcedure": ""
     },
     {
       "id": "eq_import_002",
