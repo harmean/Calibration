@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 3,
-    "updatedAt": "2026-12-21T18:51:28.469Z",
+    "updatedAt": "2026-12-21T19:07:59.368Z",
     "source": "Gage_Calibration_Due_Dates-1-1.xlsx"
   },
   "profiles": [
@@ -17,7 +17,7 @@
       "gaugeId": "ODU705.014",
       "description": "Durometer. HPSA",
       "location": "Production",
-      "status": "Active",
+      "status": "Legacy",
       "holdReason": "",
       "calibFreq": "",
       "serial": "",
